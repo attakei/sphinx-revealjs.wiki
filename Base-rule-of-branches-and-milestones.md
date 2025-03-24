@@ -9,8 +9,12 @@
 Live milestone is 3 entries.
 
 - vN.x: Issues that should be handled by current major and minor version.
-- vN.0: Issues that must be soleved until next minor version.
+- vN.M: Issues that must be soleved until next minor version.
 - v(N+1).0: Issues that have to be handled by next major version.
+
+## Notes
+
+`dev` branch and vN.M milestone are only used that there are issues marked as high priority.
 
 ## Example of mappings for branches and milestones
 
